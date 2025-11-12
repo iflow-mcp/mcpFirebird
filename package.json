@@ -1,5 +1,5 @@
 {
-  "name": "mcp-firebird",
+  "name": "@iflow-mcp/mcp-firebird",
   "version": "2.6.0",
   "description": "MCP server for Firebird database",
   "main": "dist/index.js",
